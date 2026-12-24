@@ -12,6 +12,16 @@
     "branding": {
       "icon": "Monitor"
     },
+    "sandbox": {
+      "fs": {
+        "read": [
+          "~/.config/zcc-orgo/api-key",
+          "~/.ssh/config",
+          "~/.ssh/zana-orgo-hosts.conf"
+        ]
+      },
+      "net": true
+    },
     "server": "./server.ts",
     "app": "./app.tsx",
     "skills": [
