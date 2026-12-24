@@ -51,3 +51,7 @@ zcc orgo-machines ssh <computer-id>
 ```
 
 See [LIVE_TEST.md](LIVE_TEST.md) for the live verification checklist.
+
+## Sandbox access
+
+The inventory reads the configured Orgo API key and uses the Orgo network service. Inspection can read the SSH configuration and managed host list. This grant does not permit editing the SSH directory.
